@@ -1,0 +1,119 @@
+{
+  "project": "Yale Pre-Doctoral Fellowship - Python implementation of yale_predoc.R",
+  "author": "Solomon Dejenie",
+  "run_timestamp": "2026-12-10 22:36:49",
+  "python_version": "3.13.9",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "study_period": [
+    2000,
+    2023
+  ],
+  "wb_region": "SSF",
+  "indicator_codes": {
+    "private_credit_gdp": "FS.AST.PRVT.GD.ZS",
+    "central_gov_debt_gdp": "GC.DOD.TOTL.GD.ZS",
+    "interest_payments_revenue": "GC.XPN.INTP.RV.ZS",
+    "gdp_growth": "NY.GDP.MKTP.KD.ZG",
+    "inflation": "FP.CPI.TOTL.ZG",
+    "tax_revenue_gdp": "GC.TAX.TOTL.GD.ZS"
+  },
+  "outcome": "private_credit_gdp",
+  "focal_exposures": [
+    "central_gov_debt_gdp",
+    "interest_payments_revenue"
+  ],
+  "controls": [
+    "gdp_growth",
+    "inflation",
+    "tax_revenue_gdp"
+  ],
+  "estimator": "Two-way fixed effects with country-clustered standard errors",
+  "formula": "private_credit_gdp ~ central_gov_debt_gdp + interest_payments_revenue + gdp_growth + inflation + tax_revenue_gdp | iso3 + year",
+  "panel": {
+    "n_rows": 1152,
+    "n_columns": 9,
+    "n_countries": 48,
+    "year_min": 2000,
+    "year_max": 2023,
+    "duplicate_country_year": 0,
+    "missingness": {
+      "private_credit_gdp": {
+        "missing_n": 138,
+        "coverage_pct": 88.02
+      },
+      "central_gov_debt_gdp": {
+        "missing_n": 1018,
+        "coverage_pct": 11.63
+      },
+      "interest_payments_revenue": {
+        "missing_n": 588,
+        "coverage_pct": 48.96
+      },
+      "gdp_growth": {
+        "missing_n": 29,
+        "coverage_pct": 97.48
+      },
+      "inflation": {
+        "missing_n": 103,
+        "coverage_pct": 91.06
+      },
+      "tax_revenue_gdp": {
+        "missing_n": 579,
+        "coverage_pct": 49.74
+      }
+    }
+  },
+  "sample_flow": {
+    "n_panel_rows": 1152,
+    "n_panel_countries": 48,
+    "n_complete_rows": 114,
+    "n_complete_countries": 13,
+    "n_model_rows": 107,
+    "n_model_countries": 11
+  },
+  "model_fit_statistics": {
+    "n": 107,
+    "r2": 0.9779167447501202,
+    "ar2": 0.967933903335791,
+    "wr2": 0.11109225442440951
+  },
+  "verification": {
+    "max_abs_difference": 2.0761170560490427e-14,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "small_cluster": {
+    "n_clusters": 11,
+    "methods_attempted": [
+      {
+        "method": "CR2_Satterthwaite",
+        "status": "computed",
+        "note": "Effective df approx 3.12 / 4.70; corrects over-rejection with few clusters."
+      },
+      {
+        "method": "wild_bootstrap_webb",
+        "status": "failed",
+        "note": "ImportError: wildboottest() requires the optional `wildboottest` package. Install it with `pip install wildboottest`.. Install with: pip install wildboottest"
+      }
+    ]
+  },
+  "raw_data_sha256": {
+    "country_metadata.csv": "a646eb9ad5ede74514b0e2b406533d66d8ecf5dc33a6812e0cada392ed000d4a",
+    "wdi_central_gov_debt_gdp__GC_DOD_TOTL_GD_ZS.csv": "f6f80a56e385d8c9497764d19694d32a4a2bdbf5a9474f7268f708ddf9089256",
+    "wdi_gdp_growth__NY_GDP_MKTP_KD_ZG.csv": "5095eaeb97d7366a0b4a1a2a440c0547164855cad5d9f6ae26f85916bbf5238a",
+    "wdi_inflation__FP_CPI_TOTL_ZG.csv": "261d901120168fec9b6a953a98610adcb9c853de852a17fd9ea9fd579a8b3a69",
+    "wdi_interest_payments_revenue__GC_XPN_INTP_RV_ZS.csv": "015965ee3ed291e189755e84a75ec6c05a6c4c73edf166a70993bf63f1f68028",
+    "wdi_private_credit_gdp__FS_AST_PRVT_GD_ZS.csv": "ac9af14ed849a8648816b9dce558b69478d7501a45a9a31b81a2e36c35255c90",
+    "wdi_tax_revenue_gdp__GC_TAX_TOTL_GD_ZS.csv": "29e8369608553b0f8d6e87b2ea95989a9c49671739f188a5bc74fdd6f9e618b6"
+  },
+  "packages": {
+    "pyfixest": "0.70.1",
+    "wildboottest": null,
+    "statsmodels": "0.15.0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "matplotlib": "3.11.2",
+    "requests": "2.32.5"
+  }
+}

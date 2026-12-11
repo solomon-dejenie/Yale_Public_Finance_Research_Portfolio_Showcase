@@ -1,0 +1,15 @@
+check,term,quantity,python,r,abs_diff,tolerance,ok
+TWFE focal,central_gov_debt_gdp,coef,-0.16019273303520917,-0.1601927330352094,2.220446049250313e-16,1e-06,True
+TWFE focal,central_gov_debt_gdp,std_err,0.11591632031390706,0.1159163224747679,2.1608608374856786e-09,0.0001,True
+TWFE focal,interest_payments_revenue,coef,0.2967885344943935,0.2967885344943941,5.551115123125783e-16,1e-06,True
+TWFE focal,interest_payments_revenue,std_err,0.1994426159562707,0.1994426208514452,4.895174515739953e-09,0.0001,True
+Sample flow,raw panel,n_observations,1152.0,1152.0,0.0,0.0,True
+Sample flow,raw panel,n_countries,48.0,48.0,0.0,0.0,True
+Sample flow,complete cases,n_observations,114.0,114.0,0.0,0.0,True
+Sample flow,complete cases,n_countries,13.0,13.0,0.0,0.0,True
+Sample flow,model sample,n_observations,107.0,107.0,0.0,0.0,True
+Sample flow,model sample,n_countries,11.0,11.0,0.0,0.0,True
+CR2 + Satterthwaite,central_gov_debt_gdp,std_err,0.12109198090525902,0.206307750772502,0.08521576986724297,0.0001,False
+CR2 + Satterthwaite,central_gov_debt_gdp,df,4.702766503489905,1.0034707105728722,3.699295792917033,0.001,False
+CR2 + Satterthwaite,interest_payments_revenue,std_err,0.22087154051259952,0.2586738099299341,0.03780226941733458,0.0001,False
+CR2 + Satterthwaite,interest_payments_revenue,df,3.118046883382115,1.0092695836714456,2.1087772997106695,0.001,False

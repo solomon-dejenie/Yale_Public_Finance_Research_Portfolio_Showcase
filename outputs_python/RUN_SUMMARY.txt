@@ -1,0 +1,17 @@
+YALE PRE-DOCTORAL PYTHON RESEARCH PIPELINE - RUN SUMMARY
+========================================================
+Run: 2026-12-10 22:36:49
+Python: 3.13.9
+
+Sample flow:
+  raw panel          : 1152 obs / 48 countries
+  complete cases     : 114 obs / 13 countries
+  model estimation   : 107 obs / 11 countries
+
+Focal exposures: central_gov_debt_gdp, interest_payments_revenue
+Max |TWFE - dummy OLS| difference: 2.076e-14 (tolerance 1e-08)
+Verification passed: True
+
+Small-cluster inference status:
+  - CR2_Satterthwaite : computed
+  - wild_bootstrap_webb : failed

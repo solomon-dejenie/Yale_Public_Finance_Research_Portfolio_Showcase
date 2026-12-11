@@ -1,0 +1,250 @@
+[2026-12-10 19:47:35] INFO  Environment initialized.
+[2026-12-10 19:47:35] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 19:47:35] INFO  Retrieving World Bank country metadata...
+[2026-12-10 19:47:37] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 19:47:37] INFO  Downloading private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 19:47:37] INFO    Retrieved 1152 country-year records for private_credit_gdp
+[2026-12-10 19:47:37] INFO  Downloading central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 19:47:37] INFO    Retrieved 1152 country-year records for central_gov_debt_gdp
+[2026-12-10 19:47:37] INFO  Downloading interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 19:47:38] INFO    Retrieved 1152 country-year records for interest_payments_revenue
+[2026-12-10 19:47:38] INFO  Downloading gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 19:47:38] INFO    Retrieved 1152 country-year records for gdp_growth
+[2026-12-10 19:47:38] INFO  Downloading inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 19:47:38] INFO    Retrieved 1152 country-year records for inflation
+[2026-12-10 19:47:38] INFO  Downloading tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 19:47:39] INFO    Retrieved 1152 country-year records for tax_revenue_gdp
+[2026-12-10 19:47:39] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 19:47:39] INFO  Countries represented in panel: 48
+[2026-12-10 19:49:54] INFO  Environment initialized.
+[2026-12-10 19:49:54] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 19:49:54] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 19:49:54] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 19:49:54] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 19:49:54] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 19:49:54] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 19:49:54] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 19:49:54] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 19:49:54] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 19:49:54] INFO  Countries represented in panel: 48
+[2026-12-10 19:54:39] INFO  Environment initialized.
+[2026-12-10 19:54:39] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 19:54:39] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 19:54:40] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 19:54:40] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 19:54:40] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 19:54:40] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 19:54:40] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 19:54:40] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 19:54:40] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 19:54:40] INFO  Countries represented in panel: 48
+[2026-12-10 19:58:04] INFO  Environment initialized.
+[2026-12-10 19:58:04] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 19:58:33] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 19:58:43] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 19:58:43] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 19:58:43] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 19:58:43] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 19:58:43] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 19:58:43] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 19:58:43] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 19:58:43] INFO  Countries represented in panel: 48
+[2026-12-10 20:39:41] INFO  Environment initialized.
+[2026-12-10 20:39:41] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 20:39:41] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 20:39:41] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 20:39:41] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 20:39:41] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 20:39:41] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 20:39:41] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 20:39:41] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 20:39:41] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 20:39:41] INFO  Countries represented in panel: 48
+[2026-12-10 20:40:50] INFO  Environment initialized.
+[2026-12-10 20:40:50] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 20:40:50] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 20:40:50] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 20:40:50] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 20:40:50] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 20:40:50] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 20:40:50] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 20:40:50] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 20:40:50] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 20:40:50] INFO  Countries represented in panel: 48
+[2026-12-10 21:15:45] INFO  Environment initialized.
+[2026-12-10 21:15:45] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 21:15:45] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 21:15:45] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 21:15:45] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 21:15:45] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 21:15:45] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 21:15:45] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 21:15:45] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 21:15:45] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 21:15:45] INFO  Countries represented in panel: 48
+[2026-12-10 21:27:42] INFO  Environment initialized.
+[2026-12-10 21:27:42] INFO  Python 3.13.9 | pandas 2.3.3 | pyfixest 0.70.1
+[2026-12-10 21:27:43] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 21:27:43] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 21:27:43] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 21:27:43] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 21:27:43] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 21:27:43] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 21:27:43] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 21:27:43] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 21:27:43] INFO  Countries represented in panel: 48
+[2026-12-10 21:59:40] INFO  Environment initialized.
+[2026-12-10 21:59:40] INFO  Python 3.13.9 | pandas 2.3.3 | pyfixest 0.70.1
+[2026-12-10 21:59:40] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 21:59:40] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 21:59:40] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 21:59:40] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 21:59:40] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 21:59:40] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 21:59:40] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 21:59:40] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 21:59:40] INFO  Countries represented in panel: 48
+[2026-12-10 22:14:44] INFO  Environment initialized.
+[2026-12-10 22:14:44] INFO  Python 3.13.9 | pandas 2.3.3 | pyfixest 0.70.1
+[2026-12-10 22:14:44] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 22:14:44] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 22:14:44] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 22:14:44] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 22:14:44] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 22:14:44] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 22:14:44] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 22:14:44] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 22:14:44] INFO  Countries represented in panel: 48
+[2026-12-10 22:17:55] INFO  Saved sample-flow artefacts (CSV, PNG, MD).
+[2026-12-10 22:19:21] INFO  Max |TWFE - dummy OLS| diff: 2.076e-14
+[2026-12-10 22:19:21] INFO  Independent coefficient verification passed.
+[2026-12-10 22:19:29] INFO  CR2 implementation self-test passed: True
+[2026-12-10 22:19:44] INFO  Small-cluster inference: N=107 obs, 11 clusters.
+[2026-12-10 22:19:44] INFO  Running wild-cluster bootstrap (Webb weights, 9999 reps)...
+[2026-12-10 22:19:44] WARN  Wild bootstrap failed: wildboottest() requires the optional `wildboottest` package. Install it with `pip install wildboottest`.
+[2026-12-10 22:20:02] INFO  All pipeline stages completed.
+[2026-12-10 22:21:35] INFO  Environment initialized.
+[2026-12-10 22:21:35] INFO  Python 3.13.9 | pandas 2.3.3 | pyfixest 0.70.1
+[2026-12-10 22:21:35] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 22:21:35] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 22:21:35] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 22:21:35] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 22:21:35] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 22:21:35] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 22:21:35] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 22:21:35] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 22:21:35] INFO  Countries represented in panel: 48
+[2026-12-10 22:21:36] INFO  Saved sample-flow artefacts (CSV, PNG, MD).
+[2026-12-10 22:21:36] INFO  Max |TWFE - dummy OLS| diff: 2.076e-14
+[2026-12-10 22:21:36] INFO  Independent coefficient verification passed.
+[2026-12-10 22:21:36] INFO  CR2 implementation self-test passed: True
+[2026-12-10 22:21:36] INFO  Small-cluster inference: N=107 obs, 11 clusters.
+[2026-12-10 22:21:36] INFO  Running wild-cluster bootstrap (Webb weights, 9999 reps)...
+[2026-12-10 22:21:36] WARN  Wild bootstrap failed: wildboottest() requires the optional `wildboottest` package. Install it with `pip install wildboottest`.
+[2026-12-10 22:21:36] INFO  All pipeline stages completed.
+[2026-12-10 22:36:47] INFO  Environment initialized.
+[2026-12-10 22:36:47] INFO  Python 3.13.9 | pandas 2.3.3 | pyfixest 0.70.1
+[2026-12-10 22:36:48] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 22:36:48] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 22:36:48] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 22:36:48] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 22:36:48] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 22:36:48] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 22:36:48] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 22:36:48] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 22:36:48] INFO  Countries represented in panel: 48
+[2026-12-10 22:36:48] INFO  Saved sample-flow artefacts (CSV, PNG, MD).
+[2026-12-10 22:36:49] INFO  Max |TWFE - dummy OLS| diff: 2.076e-14
+[2026-12-10 22:36:49] INFO  Independent coefficient verification passed.
+[2026-12-10 22:36:49] INFO  CR2 implementation self-test passed: True
+[2026-12-10 22:36:49] INFO  Small-cluster inference: N=107 obs, 11 clusters.
+[2026-12-10 22:36:49] INFO  Running wild-cluster bootstrap (Webb weights, 9999 reps)...
+[2026-12-10 22:36:49] WARN  Wild bootstrap failed: wildboottest() requires the optional `wildboottest` package. Install it with `pip install wildboottest`.
+[2026-12-10 22:36:49] INFO  All pipeline stages completed.
+[2026-12-10 23:59:15] INFO  Environment initialized.
+[2026-12-10 23:59:15] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-10 23:59:15] INFO  SSA economies in World Bank metadata: 48
+[2026-12-10 23:59:15] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-10 23:59:15] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-10 23:59:15] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-10 23:59:15] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-10 23:59:15] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-10 23:59:15] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-10 23:59:15] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-10 23:59:15] INFO  Countries represented in panel: 48
+[2026-12-11 00:26:05] INFO  Environment initialized.
+[2026-12-11 00:26:05] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-11 00:26:34] INFO  SSA economies in World Bank metadata: 48
+[2026-12-11 00:26:39] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-11 00:26:39] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-11 00:26:39] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-11 00:26:39] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-11 00:26:39] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-11 00:26:39] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-11 00:26:39] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-11 00:26:39] INFO  Countries represented in panel: 48
+[2026-12-11 00:29:09] INFO  Environment initialized.
+[2026-12-11 00:29:09] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-11 00:29:09] INFO  SSA economies in World Bank metadata: 48
+[2026-12-11 00:29:09] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-11 00:29:09] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-11 00:29:09] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-11 00:29:09] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-11 00:29:09] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-11 00:29:09] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-11 00:29:09] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-11 00:29:09] INFO  Countries represented in panel: 48
+[2026-12-11 00:30:33] INFO  Environment initialized.
+[2026-12-11 00:30:33] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-11 00:30:58] INFO  Environment initialized.
+[2026-12-11 00:30:58] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-11 00:31:14] INFO  SSA economies in World Bank metadata: 48
+[2026-12-11 00:31:21] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-11 00:31:21] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-11 00:31:21] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-11 00:31:21] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-11 00:31:21] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-11 00:31:21] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-11 00:31:21] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-11 00:31:21] INFO  Countries represented in panel: 48
+[2026-12-11 00:31:35] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-11 00:31:35] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-11 00:31:35] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-11 00:31:35] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-11 00:31:35] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-11 00:31:35] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-11 00:31:35] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-11 00:31:35] INFO  Countries represented in panel: 48
+[2026-12-11 00:57:05] INFO  Environment initialized.
+[2026-12-11 00:57:05] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-11 00:57:05] INFO  SSA economies in World Bank metadata: 48
+[2026-12-11 00:57:05] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-11 00:57:05] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-11 00:57:05] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-11 00:57:05] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-11 00:57:05] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-11 00:57:05] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-11 00:57:05] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-11 00:57:05] INFO  Countries represented in panel: 48
+[2026-12-11 01:23:35] INFO  Environment initialized.
+[2026-12-11 01:23:35] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-11 01:24:01] INFO  SSA economies in World Bank metadata: 48
+[2026-12-11 01:24:07] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-11 01:24:07] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-11 01:24:07] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-11 01:24:07] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-11 01:24:07] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-11 01:24:07] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-11 01:24:07] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-11 01:24:07] INFO  Countries represented in panel: 48
+[2026-12-11 01:32:17] INFO  Environment initialized.
+[2026-12-11 01:32:17] INFO  Python 3.13.18 | pandas 3.1.1 | pyfixest 0.70.1
+[2026-12-11 01:32:17] INFO  SSA economies in World Bank metadata: 48
+[2026-12-11 01:32:17] INFO  Using cached download for private_credit_gdp (FS.AST.PRVT.GD.ZS)
+[2026-12-11 01:32:17] INFO  Using cached download for central_gov_debt_gdp (GC.DOD.TOTL.GD.ZS)
+[2026-12-11 01:32:17] INFO  Using cached download for interest_payments_revenue (GC.XPN.INTP.RV.ZS)
+[2026-12-11 01:32:17] INFO  Using cached download for gdp_growth (NY.GDP.MKTP.KD.ZG)
+[2026-12-11 01:32:17] INFO  Using cached download for inflation (FP.CPI.TOTL.ZG)
+[2026-12-11 01:32:17] INFO  Using cached download for tax_revenue_gdp (GC.TAX.TOTL.GD.ZS)
+[2026-12-11 01:32:17] INFO  Panel shape: 1152 rows x 9 columns (balanced grid would be 1152)
+[2026-12-11 01:32:17] INFO  Countries represented in panel: 48

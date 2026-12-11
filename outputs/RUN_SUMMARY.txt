@@ -1,0 +1,32 @@
+YALE PRE-DOCTORAL R RESEARCH PIPELINE — RUN SUMMARY
+====================================================
+Run: 2026-12-07 23:00:43 EAT
+R version: 4.6.2
+
+Sample flow:
+  raw panel          : 1152 obs / 48 countries
+  complete cases     : 114 obs / 13 countries
+  model estimation   : 107 obs / 11 countries
+
+Focal exposures: central_gov_debt_gdp, interest_payments_revenue
+Max |TWFE − dummy OLS| difference: 8.326673e-16 (tolerance 0.00000001 )
+Verification passed: TRUE
+
+Small-cluster inference status:
+  - CR2_Satterthwaite : computed
+  - wild_bootstrap_webb : unavailable
+
+Primary outputs:
+- outputs/wdi_ssa_raw_panel.csv
+- outputs/tables/indicator_coverage.csv
+- outputs/tables/specification_comparison.csv
+- outputs/tables/twfe_focal_coefs.csv
+- outputs/tables/twfe_full_table.csv
+- outputs/tables/twfe_independent_verification.csv
+- outputs/tables/small_cluster_inference.csv (if any method was computed)
+- outputs/diagnostics/sample_flow.csv
+- outputs/diagnostics/sample_flow.png
+- outputs/diagnostics/sample_selection.md
+- outputs/diagnostics/small_cluster_status.md
+- outputs/diagnostics/run_log.json
+- outputs/diagnostics/session_info.txt

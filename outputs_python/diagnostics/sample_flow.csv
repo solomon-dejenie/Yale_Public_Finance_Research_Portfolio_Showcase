@@ -1,0 +1,4 @@
+stage,n_observations,n_countries,pct_obs_retained,pct_ctry_retained
+Raw panel (all 48 SSA economies),1152,48,100.0,100.0
+"Complete cases on outcome, both exposures and controls",114,13,9.9,27.1
+Model estimation sample (after FE singleton removal),107,11,9.3,22.9
