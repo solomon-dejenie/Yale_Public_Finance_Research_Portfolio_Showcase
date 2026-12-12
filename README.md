@@ -15,7 +15,7 @@ This repository is a self-contained, fully scripted empirical project: it pulls 
 |---|---|---|
 | **R** (primary coding sample) | [`yale_predoc.R`](yale_predoc.R) | `fixest`, `clubSandwich`, `fwildclusterboot`, `ggplot2` |
 | **Python** (notebook, same outputs) | [`Yale_Public_Finance_Reproducible_Analysis.ipynb`](Yale_Public_Finance_Reproducible_Analysis.ipynb) | `pandas`, `pyfixest`, `statsmodels` |
-| **Open Python sample code** (code, & outputs) | [`Open PDF Showcase`](https://github.com/solomon-dejenie/Yale_Public_Finance_Research_Portfolio_Showcase/blob/main/Yale_Public_Finance_Reproducible_Analysis_1001.pdf?utm_source=chatgpt.com) | `pandas`, `pyfixest`, `statsmodels` |
+| **Open Python sample code** (code, & outputs) | [`Open PDF Showcase`](file:///C:/Users/soldm/Documents/Yale_Public_Finance_Research_Portfolio_Showcase/Yale_Public_Finance_Reproducible_Analysis_1001.pdf) | `pandas`, `pyfixest`, `statsmodels` |
 | **Python** (notebook, same outputs) | [`Yale_Public_Finance_Reproducible_Analysis.ipynb`](Yale_Public_Finance_Reproducible_Analysis.ipynb) | `pandas`, `pyfixest`, `statsmodels` |
 
 ---
